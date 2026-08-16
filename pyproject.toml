@@ -1,0 +1,28 @@
+[project]
+name = "clipcu-tools"
+version = "0.0.1"
+description = "Reference/export/test tooling for clip.cu"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+reference = [
+  "clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "torch>=2.2",
+  "torchvision>=0.17",
+  "ftfy>=6.1",
+  "regex>=2023.0",
+  "tqdm>=4.66",
+]
+dev = [
+  "pytest>=8",
+  "ruff>=0.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

@@ -1,0 +1,57 @@
+# Build
+build/
+build-*/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# CUDA artifacts
+*.cubin
+*.fatbin
+*.ptx
+*.sass
+*.nsys-rep
+*.ncu-rep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model/data artifacts
+models/
+checkpoints/
+data/
+artifacts/*
+*.bin
+*.pt
+*.pth
+*.npz
+
+# Stage 1 authoritative fixture deliverable (pinned and hash-validated).
+!artifacts/reference/
+!artifacts/reference/vit_b32_reference.json
+!artifacts/reference/vit_b32_reference.npz
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Local Codex scratch
+.codex/
+
+# Local Codex/agent task and workflow instructions
+AGENTS.md
+CODEX_TASK.md
+START_CODEX.md
+docs/AGENT_WORKFLOW.md
